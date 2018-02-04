@@ -1,4 +1,4 @@
-> 如果你已经熟悉翻译流程了，那么如何在 Github 上开始翻译呢？
+> 如果你已经熟悉翻译流程了，那么如何在 Github Fork新分支贡献翻译呢？
 
 ## Clone 源代码
   `➜  ~ git clone git@github.com:clickhousecn/ch_in_chinese.git`
