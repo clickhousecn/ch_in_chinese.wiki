@@ -1,1 +1,8 @@
-Welcome to the ch_in_chinese wiki!
+> ClickHouse 中文翻译计划
+
+
+1. [如何参与翻译] TODO
+2. [如何编译文档](https://github.com/clickhousecn/ch_in_chinese/wiki/%E5%A6%82%E4%BD%95%E7%BC%96%E8%AF%91%E6%96%87%E6%A1%A3)
+3. [中文文档排版指北](https://github.com/clickhousecn/ch_in_chinese/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3%E6%8E%92%E7%89%88%E6%8C%87%E5%8C%97)
+
+ 
