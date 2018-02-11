@@ -8,6 +8,13 @@
 ## Clone 你的 repo 代码到本地
   `➜  ~ git clone git@github.com:sundy-li/ch_in_chinese.git`
 
+## 添加 upstream源，合并最新master代码
+  ```
+   git remote add upstream git@github.com:clickhousecn/ch_in_chinese.git
+   git fetch upstream
+   git merge upstream/master
+  ```
+
 ## 切换到你本次翻译的分支名，规范中使用 issue 的序号即可
 
 ```
